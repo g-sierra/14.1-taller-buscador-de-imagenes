@@ -1,0 +1,32 @@
+main {
+  min-height: calc(100vh - 160px);
+}
+
+#contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  justify-items: center;
+  align-items: center;
+
+  gap: 1rem;
+}
+
+.message {
+  grid-column: 1 / -1;
+}
+
+.card {
+  max-width: 400px;
+  width: 100%;
+  max-height: 600px;
+}
+
+.card-img-top {
+  min-height: 250px;
+  max-height: 300px;
+  object-fit: cover;
+}
+
+.card-body {
+  overflow: auto;
+}
